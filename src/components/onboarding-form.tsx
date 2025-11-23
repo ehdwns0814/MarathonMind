@@ -103,7 +103,7 @@ export function OnboardingForm() {
                 <FormItem>
                   <FormLabel className="text-base">What's your primary goal distance?</FormLabel>
                   <FormControl>
-                    <>
+                    <div>
                       <Slider
                         min={5}
                         max={42}
@@ -112,7 +112,7 @@ export function OnboardingForm() {
                         defaultValue={[field.value]}
                       />
                       <div className="text-center font-semibold text-primary">{field.value} km</div>
-                    </>
+                    </div>
                   </FormControl>
                   <FormDescription>
                     Select the distance you are most interested in (5km to Full Marathon).
