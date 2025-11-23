@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "course-1",
+      "description": "A scenic marathon course along a city waterfront.",
+      "imageUrl": "https://images.unsplash.com/photo-1719299246501-be506f317b51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXJhdGhvbiUyMGNpdHl8ZW58MHx8fHwxNzYzOTEzMzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marathon city"
+    },
+    {
+      "id": "course-2",
+      "description": "A challenging marathon course through mountain roads.",
+      "imageUrl": "https://images.unsplash.com/photo-1722885940231-c5f4439d3075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYXJhdGhvbiUyMG1vdW50YWlufGVufDB8fHx8MTc2MzkxMzM1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marathon mountain"
+    },
+    {
+      "id": "course-3",
+      "description": "A flat and fast marathon course through a park.",
+      "imageUrl": "https://images.unsplash.com/photo-1751592552071-8f29233b1f63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXJhdGhvbiUyMHBhcmt8ZW58MHx8fHwxNzYzOTEzMzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marathon park"
+    },
+    {
+      "id": "course-4",
+      "description": "A marathon course winding through a forest trail.",
+      "imageUrl": "https://images.unsplash.com/photo-1531098666656-ada1e8801d42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXJhdGhvbiUyMGZvcmVzdHxlbnwwfHx8fDE3NjM5MTMzNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marathon forest"
+    },
+    {
+      "id": "course-5",
+      "description": "A marathon course with a view of the ocean.",
+      "imageUrl": "https://images.unsplash.com/photo-1707803731043-7257a5454b81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJhdGhvbiUyMG9jZWFufGVufDB8fHx8MTc2MzkxMzM1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marathon ocean"
+    },
+    {
+      "id": "avatar-1",
+      "description": "A user avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1571008887538-b36bb32f4571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBydW5uaW5nfGVufDB8fHx8MTc2MzkxMzM1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person running"
+    }
+  ]
 }
